@@ -12,16 +12,10 @@ extern "C" {
 
 #ifndef __libnix__
 #ifndef _REENT_ONLY
-#define errno (*__errno())
-#ifdef __NO_INLINE__
-extern int *__errno (void);
-#else
-static inline __stdargs int *
-__errno ()
-{
-  return &_REENT->_errno;
-}
-#endif
+/* XSDK: the X68000 C library (XC libc.a) keeps errno in a plain global
+   variable (the same one declared in <stdlib.h> and <math.h>).  The newlib
+   (*__errno()) form pointed at the reent structure, which libc never sets. */
+extern volatile int errno;
 #endif
 
 #ifndef __IMPORT

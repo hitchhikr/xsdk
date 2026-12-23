@@ -8,6 +8,10 @@
 #ifndef	_COMPLEX_H
 #define	_COMPLEX_H
 
+/* XSDK: <math.h> (XC) declares struct complex and cabs(struct complex *);
+   include it before "complex" becomes a macro for _Complex. */
+#include <math.h>
+
 #define complex _Complex
 #define _Complex_I 1.0fi
 #define I _Complex_I
@@ -87,7 +91,8 @@ long double complex clogl(long double complex);
    #endif
 */
 long double cabsl(long double complex) ;
-double cabs(double complex) ;
+/* XSDK: cabs() is the XC version from <math.h>: double cabs(struct complex *) */
+//double cabs(double complex) ;
 float cabsf(float complex) ;
 
 /* 7.3.8.2 The cpow functions */

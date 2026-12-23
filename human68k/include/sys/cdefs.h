@@ -40,6 +40,11 @@
 #ifndef	_SYS_CDEFS_H_
 #define	_SYS_CDEFS_H_
 
+/* XSDK: some headers mark functions with the Amiga gcc __stdargs; nothing here */
+#ifndef __stdargs
+#define __stdargs
+#endif
+
 #include <machine/_default_types.h>
 #include <sys/features.h>
 #include <stddef.h>

@@ -95,7 +95,12 @@
 /* #undef _RETARGETABLE_LOCKING */
 
 /* Define to use type long for time_t.  */
-/* #undef _WANT_USE_LONG_TIME_T */
+
+/* XSDK: time_t is long, as in the XC libc and its stddef.h */
+#define _WANT_USE_LONG_TIME_T 1
+#ifndef _USE_LONG_TIME_T
+#define _USE_LONG_TIME_T
+#endif
 
 /*
  * Iconv encodings enabled ("to" direction)

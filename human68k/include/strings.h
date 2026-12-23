@@ -28,6 +28,9 @@
 #ifndef _STRINGS_H_
 #define	_STRINGS_H_
 
+#include <sys/types.h>      /* XSDK: size_t */
+#include <sys/_locale.h>	/* XSDK: locale_t */
+
 #if __BSD_VISIBLE || __POSIX_VISIBLE <= 200112
 int	 bcmp(const void *, const void *, size_t);	/* LEGACY */
 void	 bcopy(const void *, void *, size_t);			/* LEGACY */

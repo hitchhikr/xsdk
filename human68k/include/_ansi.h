@@ -7,6 +7,11 @@
 #ifndef	_ANSIDECL_H_
 #define	_ANSIDECL_H_
 
+/* XSDK: some headers mark functions with the Amiga gcc __stdargs; nothing here */
+#ifndef __stdargs
+#define __stdargs
+#endif
+
 //#include <newlib.h>
 #include <config.h>
 

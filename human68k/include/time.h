@@ -16,7 +16,8 @@
 #include <stddef.h>
 
 /* Get _CLOCKS_PER_SEC_ */
-#include <machine/time.h>
+#include <reent.h>
+#include <sys/_locale.h>
 
 #ifndef _CLOCKS_PER_SEC_
 #define _CLOCKS_PER_SEC_ 1000
@@ -27,10 +28,6 @@
 
 #include <sys/types.h>
 #include <sys/timespec.h>
-
-#if __POSIX_VISIBLE >= 200809
-#include <sys/_locale.h>
-#endif
 
 _BEGIN_STD_C
 

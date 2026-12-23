@@ -13,7 +13,8 @@ extern "C" {
 #include <sys/_types.h>
 #include <stddef.h>
 
-extern char **environ;
+/* XSDK: same type as in the XC <stdlib.h> (libc.a symbol environ) */
+extern unsigned char **environ;
 
 __stdargs void	_exit (int __status) _ATTRIBUTE ((__noreturn__));
 

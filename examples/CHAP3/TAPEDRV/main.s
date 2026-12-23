@@ -3,7 +3,7 @@
 ;
     mc68000
     opt o+
-    opt all+
+    opt a+
 
 	include	doscalls.inc
 	section .text,code

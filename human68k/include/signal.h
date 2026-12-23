@@ -1,35 +1,26 @@
-#ifndef _SIGNAL_H_
-#define _SIGNAL_H_
+#ifndef __SIGNAL_H
+#define __SIGNAL_H
 
-#include "_ansi.h"
-#include <sys/cdefs.h>
-#include <sys/signal.h>
-
-_BEGIN_STD_C
-
-typedef int	sig_atomic_t;		/* Atomic entity type (ANSI) */
-#if __BSD_VISIBLE
-typedef _sig_func_ptr sig_t;		/* BSD naming */
-#endif
-#if __GNU_VISIBLE
-typedef _sig_func_ptr sighandler_t;	/* glibc naming */
+#ifdef __cplusplus
+extern "C"
+{
 #endif
 
-#define SIG_DFL ((_sig_func_ptr)0)	/* Default action */
-#define SIG_IGN ((_sig_func_ptr)1)	/* Ignore action */
-#define SIG_ERR ((_sig_func_ptr)-1)	/* Error return */
+typedef int sig_atomic_t;
+typedef void (*_sig_func_ptr)(int);
+#define SIG_DFL ((_sig_func_ptr) 0)
+#define SIG_IGN ((_sig_func_ptr) 1)
+#define SIG_ERR ((_sig_func_ptr) -1)
+#define SIGINT 0xfff1 /* CTRL+C (DOS _CTRLVC vector) */
+#define SIGABRT 0xfffa /* abort() */
+#define SIGTERM 0xfffb /* raise only */
+#define SIGSEGV 0x02 /* bus error exception */
+#define SIGILL 0x04 /* illegal instruction exception */
+#define SIGFPE 0x05 /* zero divide exception */
+_sig_func_ptr signal(int, _sig_func_ptr);
+int raise(int);
 
-struct _reent;
-
-_sig_func_ptr _signal_r (struct _reent *, int, _sig_func_ptr);
-int	_raise_r (struct _reent *, int);
-
-#ifndef _REENT_ONLY
-_sig_func_ptr signal (int, _sig_func_ptr);
-int	raise (int);
-void	psignal (int, const char *);
+#ifdef __cplusplus
+}
 #endif
-
-_END_STD_C
-
-#endif /* _SIGNAL_H_ */
+#endif

@@ -2,7 +2,7 @@
 ; Wobble
 ; A 506 bytes effect for the X68000.
 ; Written by Franck 'hitchhikr' Charlet.
-; NOTE: NO EMULATOR CAN RENDER THIS PROPERLY
+; NOTE: XM6 EMULATOR CAN'T RENDER THIS PROPERLY
 ;       DUE TO THE SPRITES BEING RELOADED AT EACH LINE !
 ; =======================================================
 

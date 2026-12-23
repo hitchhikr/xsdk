@@ -37,6 +37,7 @@
 #ifndef _REGEX_H_
 #define	_REGEX_H_
 
+#include <sys/types.h>   /* XSDK: off_t */
 #include <sys/cdefs.h>
 
 /* types */

@@ -9,6 +9,7 @@
 #include <sys/syslimits.h>
 #include <machine/endian.h>
 #include <machine/param.h>
+#include <machine/limits.h>
 
 #ifndef NBBY
 # define NBBY 8		/* number of bits in a byte */

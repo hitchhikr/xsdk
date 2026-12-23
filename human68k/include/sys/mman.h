@@ -2,6 +2,8 @@
 
 #define __SYS_MMAN_H
 
+#include <sys/types.h> /* XSDK: size_t, off_t */
+
 #ifdef __cplusplus
 extern "C"
 {

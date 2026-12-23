@@ -13,7 +13,7 @@ LIBS =
 .c.o:
 	$(CC) $(CFLAGS) -o $@ -c $<
 .s.o:
-	$(AS) -I$(XSDK)/human68k/include -nomsg=2050 -nomsg=2054 -nomsg=2052 -devpac -quiet -Felf -o $@ $<
+	$(AS) -I$(XSDK)/human68k/include -quiet -Felf -o $@ $<
 
 files = main.o
 

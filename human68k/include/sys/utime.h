@@ -5,6 +5,8 @@
    particular system.  If there is a utime.h in libc/sys/SYSDIR/sys,
    it will override this one.  */
 
+#include <sys/types.h> /* XSDK: time_t */
+
 #ifdef __cplusplus
 extern "C" {
 #endif

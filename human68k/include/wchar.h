@@ -71,10 +71,8 @@ _BEGIN_STD_C
 
 #if __POSIX_VISIBLE >= 200809 || _XSI_VISIBLE
 /* As in stdio.h, <sys/reent.h> defines __FILE. */
-#if !defined(__FILE_defined)
-typedef __FILE FILE;
-# define __FILE_defined
-#endif
+/* XSDK: FILE is the XC stdio type (struct _iobuf) */
+#include <stdio.h>
 #endif
 
 /* As required by POSIX.1-2008, declare tm as incomplete type.
