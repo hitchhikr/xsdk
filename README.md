@@ -3,7 +3,8 @@ which is an updated and debugged version of the old Lyderic Maillet human68k too
 
 With a newer gcc (13.4.1), vasm/vlink, translated examples/games, asm includes, documents and extra tools.
 
-Set the "XSDK" environment variable to the root dir of where the SDK is installed (also XSDK\bin have to be in PATH if used in Wine).
+Set the "XSDK" environment variable to the root dir of where the SDK is installed
+(also XSDK\bin have to be in PATH if you're using Wine).
 
 Quirks:
 
